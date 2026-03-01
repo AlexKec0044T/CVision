@@ -1,4 +1,8 @@
 package com.pushker.cvision.rules;
 
-public class ScreeningRule {
+import com.pushker.cvision.model.JobRequirement;
+import com.pushker.cvision.model.Resume;
+
+public interface ScreeningRule {
+    void apply(Resume resume, JobRequirement job);
 }
